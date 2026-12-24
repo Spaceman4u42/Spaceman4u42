@@ -1,5 +1,5 @@
 # Bazzite & Fedora Atomic CLI Suite
 
-Zero-dependency Python utilities, systemd cgroup watchers, and local AI guides.
-
-- **Full Catalog & Releases:** https://github.io **GitHub Sponsors:** https://github.com **PayPal:** https://paypal.me
+- Storefront: https://Spaceman4u42.github.io
+- Sponsors: https://github.comSpaceman4u42
+- PayPal: https://paypal.me
