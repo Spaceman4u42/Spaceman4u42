@@ -2,4 +2,4 @@
 
 Zero-dependency Python utilities, systemd cgroup watchers, and local AI guides.
 
-- **Storefront:** https://github.io **Sponsors:** https://github.com **PayPal:** https://paypal.me
+- **Full Catalog & Releases:** https://github.io **GitHub Sponsors:** https://github.com **PayPal:** https://paypal.me
